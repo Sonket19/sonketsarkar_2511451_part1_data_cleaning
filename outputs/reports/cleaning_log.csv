@@ -1,0 +1,9 @@
+Timestamp,Task,Action,Records_Affected,Notes
+2026-06-28 18:06:34,Task 1,Load raw data,520,"Shape: (520, 16)"
+2026-06-28 18:06:34,Task 2,Clean text fields,520,"Standardised Name, Email, Gender, City, Country"
+2026-06-28 18:06:34,Task 3,Validate dates,349,Parsed multiple date formats
+2026-06-28 18:06:34,Task 4,Remove duplicates,20,520 → 500 rows
+2026-06-28 18:06:34,Task 5,Apply business rules,500,"Age, Amount, Satisfaction, LoyaltyPoints validated"
+2026-06-28 18:06:34,Task 6,Create calculated columns,500,"Gross_Sales, Net_Sales, Age_Group, Loyalty_Tier, High_Value_Customer"
+2026-06-28 18:06:34,Task 7,Data quality report,16,16 columns assessed
+2026-06-28 18:06:34,Task 8,Pivot summary report,3,3 pivot tables created
